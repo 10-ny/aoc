@@ -17,9 +17,6 @@ class Day01 : Solution<List<String>>() {
         NINE("nine", 9),
     }
 
-    /**
-     * Second part
-     */
     class WrittenDigits {
         companion object {
             fun getDigitOrWord(text: String, backwards: Boolean): Int {
@@ -42,22 +39,6 @@ class Day01 : Solution<List<String>>() {
                     }
                 }
                 return finalResult.toInt()
-            }
-        }
-    }
-
-    /**
-     * First part
-     */
-    class Digits {
-        companion object {
-            private fun getDigit(text: String): Int? {
-                return text.firstOrNull { it.isDigit() }?.digitToInt()
-            }
-
-            fun getDigits(text: String): Int {
-                val finalNumber: String = getDigit(text = text).toString() + getDigit(text = text.reversed()).toString()
-                return finalNumber.toInt()
             }
         }
     }
