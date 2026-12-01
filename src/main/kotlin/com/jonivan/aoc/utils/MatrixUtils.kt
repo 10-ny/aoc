@@ -5,8 +5,6 @@ data class Grid(
     val columns: Int,
     val something: Map<Int, Int>
 ) {
-
     fun rows() = rows
     fun columns() = columns
-
 }
